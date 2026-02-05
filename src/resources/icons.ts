@@ -47,6 +47,23 @@ import {
 
 import { FaDiscord, FaGithub, FaLinkedin, FaX, FaThreads, FaInstagram, FaXTwitter, FaFacebook, FaPinterest, FaWhatsapp, FaReddit, FaTelegram, } from "react-icons/fa6";
 
+import {
+  GiIndianPalace,
+  GiLotusFlower,
+  GiTemple,
+  GiElephant,
+  GiSpiceJar,
+  GiAsianLantern,
+} from "react-icons/gi";
+
+import {
+  MdOutlineTempleHindu,
+  MdFestival,
+  MdRiceBowl,
+} from "react-icons/md";
+
+import { TbYoga, TbOm } from "react-icons/tb";
+
 export const iconLibrary: Record<string, IconType> = {
   arrowUpRight: HiArrowUpRight,
   arrowRight: HiArrowRight,
@@ -97,6 +114,18 @@ export const iconLibrary: Record<string, IconType> = {
   signpost: PiSignpostDuotone,
   path: PiPathDuotone,
   location: HiOutlineMapPin,
+  // India-specific icons
+  palace: GiIndianPalace,
+  lotus: GiLotusFlower,
+  temple: GiTemple,
+  hinduTemple: MdOutlineTempleHindu,
+  elephant: GiElephant,
+  spices: GiSpiceJar,
+  yoga: TbYoga,
+  om: TbOm,
+  festival: MdFestival,
+  diya: GiAsianLantern,
+  indianFood: MdRiceBowl,
 };
 
 export type IconLibrary = typeof iconLibrary;

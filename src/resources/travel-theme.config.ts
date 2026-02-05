@@ -2,62 +2,62 @@
  * Travel Theme Configuration
  *
  * Defines travel-themed visual settings, color palette, and effects
- * for the portfolio website transformation
+ * for the India-focused travel portfolio
  */
 
 export const travelTheme = {
-  // Travel-inspired color palette
+  // India-inspired color palette
   colors: {
-    brand: "emerald",    // nature/adventure green
-    accent: "orange",    // sunset/adventure orange
-    neutral: "sand",     // warm earth tones
+    brand: "orange",    // saffron/marigold for India
+    accent: "magenta",  // vibrant festival colors
+    neutral: "gray",    // marble/stone aesthetic
   },
 
-  // Visual effects for travel aesthetic
+  // Visual effects for India travel aesthetic
   effects: {
     dots: {
       display: true,
-      opacity: 30,
-      size: "2",
-      color: "brand-background-strong" // map-like dotted pattern
+      opacity: 20,
+      size: "3",
+      color: "accent-background-strong" // rangoli-dot style
     },
     lines: {
       display: true,
-      opacity: 15,
-      color: "neutral-alpha-weak",
-      size: "16",
-      thickness: 1,
-      angle: 90 // latitude/longitude lines
+      opacity: 12,
+      color: "brand-alpha-weak",
+      size: "24",
+      thickness: 2,
+      angle: 45 // mandala-style patterns
     },
     gradient: {
-      display: false,
-      opacity: 100
+      display: true,
+      opacity: 30
     },
     grid: {
       display: false
     }
   },
 
-  // Travel metaphors and terminology
+  // India travel metaphors and terminology
   metaphors: {
     projects: {
-      title: "Destinations",
-      subtitle: "Places I've explored in my journey",
+      title: "Indian Destinations",
+      subtitle: "Exploring India's diverse regions",
       icon: "mapPin"
     },
     blog: {
-      title: "Travel Journal",
-      subtitle: "Stories from the road",
+      title: "Yatra Journal",
+      subtitle: "Stories from Indian trails",
       icon: "journal"
     },
     about: {
-      title: "Passport",
-      subtitle: "About the traveler",
+      title: "Traveler's Passport",
+      subtitle: "About the explorer",
       icon: "passport"
     },
     gallery: {
-      title: "Photo Album",
-      subtitle: "Captured moments",
+      title: "Indian Moments",
+      subtitle: "Colors of India",
       icon: "camera"
     },
     home: {
@@ -79,7 +79,24 @@ export const travelTheme = {
       enabled: true,
       showCoordinates: true
     }
-  }
+  },
+
+  // India-specific data
+  regions: [
+    "North India",
+    "South India",
+    "East India",
+    "West India",
+    "Northeast India",
+    "Central India"
+  ],
+
+  seasons: [
+    "Summer (March-June)",
+    "Monsoon (July-September)",
+    "Post-Monsoon (October-November)",
+    "Winter (December-February)"
+  ]
 } as const;
 
 export type TravelTheme = typeof travelTheme;

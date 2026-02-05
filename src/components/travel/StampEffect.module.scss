@@ -16,4 +16,24 @@
   animation: stamp forwards;
   color: var(--accent-on-background-strong);
   display: inline-block;
+
+  // Indian postal stamp variant
+  &.indiaPost {
+    border: 3px double var(--brand-alpha-strong);
+    border-radius: 2px;
+    padding: 8px;
+    background:
+      repeating-linear-gradient(
+        45deg,
+        var(--accent-alpha-weak),
+        var(--accent-alpha-weak) 10px,
+        transparent 10px,
+        transparent 20px
+      );
+
+    // Perforated edge effect
+    box-shadow:
+      0 0 0 3px var(--surface-background),
+      0 0 0 4px var(--brand-alpha-medium);
+  }
 }

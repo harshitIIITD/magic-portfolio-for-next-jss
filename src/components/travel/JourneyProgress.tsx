@@ -10,11 +10,11 @@ interface JourneyProgressProps {
 }
 
 /**
- * JourneyProgress - A scroll-based progress indicator with travel theme
+ * JourneyProgress - A scroll-based progress indicator with India travel theme
  *
  * Features:
  * - Progress bar based on scroll position
- * - Optional coordinate display
+ * - India journey coordinates display (Delhi to Kerala)
  * - Smooth animations
  */
 export const JourneyProgress: React.FC<JourneyProgressProps> = ({
@@ -32,10 +32,17 @@ export const JourneyProgress: React.FC<JourneyProgressProps> = ({
 
       setProgress(Math.min(100, Math.max(0, progressPercentage)));
 
-      // Simulate coordinate changes based on scroll
+      // India journey coordinates - from Delhi (North) to Kerala (South)
       if (showCoordinates) {
-        const lat = 40.7128 + (progressPercentage / 100) * 10; // Simulated latitude
-        const lng = -74.0060 + (progressPercentage / 100) * 15; // Simulated longitude
+        // Delhi: 28.6139° N, 77.2090° E (start)
+        // Kerala: 10.8505° N, 76.2711° E (end)
+        const startLat = 28.6139;
+        const endLat = 10.8505;
+        const startLng = 77.2090;
+        const endLng = 76.2711;
+
+        const lat = startLat + ((endLat - startLat) * (progressPercentage / 100));
+        const lng = startLng + ((endLng - startLng) * (progressPercentage / 100));
         setCoordinates({ lat, lng });
       }
     };
@@ -60,7 +67,7 @@ export const JourneyProgress: React.FC<JourneyProgressProps> = ({
             {coordinates.lat.toFixed(4)}° N
           </Text>
           <Text size="xs" variant="body-default-s">
-            {coordinates.lng.toFixed(4)}° W
+            {Math.abs(coordinates.lng).toFixed(4)}° E
           </Text>
         </Flex>
       )}

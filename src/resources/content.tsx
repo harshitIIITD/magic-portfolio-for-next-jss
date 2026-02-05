@@ -2,14 +2,14 @@ import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/
 import { Line, Row, Text } from "@once-ui-system/core";
 
 const person: Person = {
-  firstName: "Selene",
-  lastName: "Yu",
-  name: `Selene Yu`,
-  role: "Design Engineer",
+  firstName: "Priya",
+  lastName: "Sharma",
+  name: `Priya Sharma`,
+  role: "Travel Storyteller",
   avatar: "/images/avatar.jpg",
   email: "example@gmail.com",
-  location: "Asia/Jakarta", // Expecting the IANA time zone identifier, e.g., 'Europe/Vienna'
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  location: "Asia/Kolkata", // IST timezone - Kolkata, India
+  languages: ["English", "Hindi", "Bengali"], // Indian languages
 };
 
 const newsletter: Newsletter = {
@@ -58,17 +58,17 @@ const home: Home = {
   path: "/",
   image: "/images/og/home.jpg",
   label: "Home",
-  title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Building bridges between design and code</>,
+  title: `India Travel Chronicles - ${person.name}`,
+  description: `Exploring India's diversity through travel stories, cultural insights, and photography`,
+  headline: <>Discovering India, One Journey at a Time</>,
   featured: {
     display: true,
     title: (
       <Row gap="12" vertical="center">
-        <strong className="ml-4">Once UI</strong>{" "}
+        <strong className="ml-4">Featured Journey</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
-        <Text marginRight="4" onBackground="brand-medium">
-          Featured work
+        <Text marginRight="4" onBackground="accent-medium">
+          Latest expedition
         </Text>
       </Row>
     ),
@@ -76,7 +76,8 @@ const home: Home = {
   },
   subline: (
     <>
-    I'm Selene, a design engineer at <Text as="span" size="xl" weight="strong">ONCE UI</Text>, where I craft intuitive <br /> user experiences. After hours, I build my own projects.
+    I'm Priya, a travel storyteller exploring the <Text as="span" size="xl" weight="strong">incredible diversity</Text> of India,
+    <br /> from Himalayan peaks to coastal paradises, ancient temples to modern cities.
 </>
   ),
 };
@@ -99,55 +100,56 @@ const about: About = {
   },
   intro: {
     display: true,
-    title: "Introduction",
+    title: "Namaste",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Based in Mumbai, I'm a travel writer and photographer passionate about showcasing
+        India's incredible diversity. From the snow-capped Himalayas to Kerala's backwaters,
+        from Rajasthan's golden deserts to Northeast's lush valleys, I document the colors,
+        flavors, and stories that make India extraordinary.
       </>
     ),
   },
   work: {
     display: true, // set to false to hide this section
-    title: "Work Experience",
+    title: "Travel Expeditions",
     experiences: [
       {
-        company: "FLY",
+        company: "Incredible India Magazine",
         timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        role: "Travel Writer & Photographer",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            Documented 28 states and 8 union territories, covering heritage sites, cuisines,
+            festivals, and local traditions through 200+ published articles and 5000+ photographs.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Created immersive travel guides for UNESCO World Heritage Sites including Taj Mahal,
+            Hampi, Khajuraho, and Ajanta-Ellora Caves, increasing visitor engagement by 45%.
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
             src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
+            alt: "India Travel Photography",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Regional Heritage Tours",
+        timeframe: "2019 - 2022",
+        role: "Cultural Guide & Content Creator",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Led experiential tours focusing on regional cuisines, textile traditions, and
+            classical arts across South India, Rajasthan, and Northeast regions.
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Built digital archive of 150+ traditional crafts and artisan stories, helping
+            preserve intangible cultural heritage.
           </>,
         ],
         images: [],
@@ -156,73 +158,91 @@ const about: About = {
   },
   studies: {
     display: true, // set to false to hide this section
-    title: "Studies",
+    title: "Background",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "University of Delhi",
+        description: <>Studied History and Anthropology, specializing in Indian cultural studies.</>,
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "National Institute of Travel & Tourism",
+        description: <>Certified Travel & Tourism Management, Heritage Conservation.</>,
       },
     ],
   },
   technical: {
     display: true, // set to false to hide this section
-    title: "Technical skills",
+    title: "Expertise",
     skills: [
       {
-        title: "Figma",
+        title: "Travel Photography",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>Capturing India's architectural marvels, festivals, landscapes, and people through visual storytelling.</>
         ),
         tags: [
           {
-            name: "Figma",
-            icon: "figma",
+            name: "Photography",
+            icon: "camera",
+          },
+          {
+            name: "Drone Videography",
+            icon: "airplane",
           },
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
           {
             src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
+            alt: "Travel Photography",
             width: 16,
             height: 9,
           },
           {
             src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
+            alt: "Documentary Photography",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        title: "Next.js",
+        title: "Regional Indian Cuisines",
         description: (
-          <>Building next gen apps with Next.js + Once UI + Supabase.</>
+          <>Expert in identifying and documenting regional food traditions from Kashmir to Kanyakumari.</>
         ),
         tags: [
           {
-            name: "JavaScript",
-            icon: "javascript",
+            name: "Food Culture",
+            icon: "map",
           },
           {
-            name: "Next.js",
-            icon: "nextjs",
+            name: "Street Food",
+            icon: "mapPin",
+          },
+        ],
+        // optional: leave the array empty if you don't want to display images
+        images: [],
+      },
+      {
+        title: "Digital Storytelling",
+        description: (
+          <>Creating immersive travel content through blogs, videos, and interactive maps.</>
+        ),
+        tags: [
+          {
+            name: "Content Creation",
+            icon: "journal",
           },
           {
-            name: "Supabase",
-            icon: "supabase",
+            name: "Video Editing",
+            icon: "camera",
           },
         ],
         // optional: leave the array empty if you don't want to display images
         images: [
           {
             src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
+            alt: "Digital Content",
             width: 16,
             height: 9,
           },
@@ -234,27 +254,27 @@ const about: About = {
 
 const blog: Blog = {
   path: "/blog",
-  label: "Blog",
-  title: "Writing about design and tech...",
-  description: `Read what ${person.name} has been up to recently`,
+  label: "Yatra Journal",
+  title: "Stories from across India",
+  description: `Tales of culture, cuisine, and discovery from the Indian subcontinent`,
   // Create new blog posts by adding a new .mdx file to app/blog/posts
   // All posts will be listed on the /blog route
 };
 
 const work: Work = {
   path: "/work",
-  label: "Work",
-  title: `Projects – ${person.name}`,
-  description: `Design and dev projects by ${person.name}`,
+  label: "Destinations",
+  title: "Indian Destinations Explored",
+  description: `From Himalayan villages to coastal retreats, explore India's diverse regions`,
   // Create new project pages by adding a new .mdx file to app/blog/posts
   // All projects will be listed on the /home and /work routes
 };
 
 const gallery: Gallery = {
   path: "/gallery",
-  label: "Gallery",
-  title: `Photo gallery – ${person.name}`,
-  description: `A photo collection by ${person.name}`,
+  label: "Photo Gallery",
+  title: "Colors of India",
+  description: `A visual journey through India's festivals, landscapes, and daily life`,
   // Images by https://lorant.one
   // These are placeholder images, replace with your own
   images: [

@@ -72,12 +72,12 @@ const fonts: FontsConfig = {
 };
 
 // default customization applied to the HTML in the main layout.tsx
-// Travel theme: emerald (nature/adventure), orange (sunset/adventure), sand (warm earth tones)
+// India travel theme: saffron/orange (spirituality, courage), magenta (festivals), gray (marble/stone)
 const style: StyleConfig = {
   theme: "system", // dark | light | system
-  neutral: "sand", // sand | gray | slate | custom - warm earth tones for travel aesthetic
-  brand: "emerald", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - nature/adventure green
-  accent: "orange", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - sunset/adventure orange
+  neutral: "gray", // sand | gray | slate | custom - marble/stone aesthetic for India
+  brand: "orange", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - saffron/marigold for India
+  accent: "magenta", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - vibrant festival colors
   solid: "contrast", // color | contrast
   solidStyle: "flat", // flat | plastic
   border: "playful", // rounded | playful | conservative
@@ -108,21 +108,21 @@ const effects: EffectsConfig = {
     radius: 100,
   },
   gradient: {
-    display: false,
-    opacity: 100,
+    display: true, // enable for vibrant India colors
+    opacity: 30,
     x: 50,
     y: 60,
     width: 100,
     height: 50,
     tilt: 0,
-    colorStart: "accent-background-strong",
-    colorEnd: "page-background",
+    colorStart: "accent-background-strong", // gold/magenta
+    colorEnd: "brand-background-strong", // saffron to create vibrant gradient
   },
   dots: {
     display: true,
-    opacity: 30, // map-like pattern
-    size: "2",
-    color: "brand-background-strong",
+    opacity: 20, // rangoli-dot feel
+    size: "3", // larger dots for Indian aesthetic
+    color: "accent-background-strong", // accent color for dots
   },
   grid: {
     display: false,
@@ -132,12 +132,12 @@ const effects: EffectsConfig = {
     height: "0.25rem",
   },
   lines: {
-    display: true, // latitude/longitude lines for travel theme
-    opacity: 15,
-    color: "neutral-alpha-weak",
-    size: "16",
-    thickness: 1,
-    angle: 90,
+    display: true, // mandala-style patterns for India theme
+    opacity: 12,
+    color: "brand-alpha-weak",
+    size: "24", // larger for mandala patterns
+    thickness: 2, // thicker lines
+    angle: 45, // diagonal for different aesthetic
   },
 };
 
