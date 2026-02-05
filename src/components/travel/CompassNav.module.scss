@@ -1,0 +1,8 @@
+.compass {
+  display: inline-block;
+  color: var(--brand-on-background-strong);
+
+  &:hover {
+    color: var(--accent-on-background-strong);
+  }
+}

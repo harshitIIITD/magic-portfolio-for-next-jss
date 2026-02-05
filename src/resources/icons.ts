@@ -12,6 +12,8 @@ import {
   HiOutlineDocument,
   HiOutlineGlobeAsiaAustralia,
   HiOutlineRocketLaunch,
+  HiOutlineMapPin,
+  HiOutlineMap,
 } from "react-icons/hi2";
 
 import {
@@ -20,6 +22,20 @@ import {
   PiGridFourDuotone,
   PiBookBookmarkDuotone,
   PiImageDuotone,
+  PiCompassDuotone,
+  PiMapPinDuotone,
+  PiIdentificationCardDuotone,
+  PiBookOpenDuotone,
+  PiCameraDuotone,
+  PiAirplaneTiltDuotone,
+  PiBackpackDuotone,
+  PiMountainsDuotone,
+  PiSuitcaseRollingDuotone,
+  PiGlobeHemisphereWestDuotone,
+  PiMapTrifoldDuotone,
+  PiStampDuotone,
+  PiSignpostDuotone,
+  PiPathDuotone,
 } from "react-icons/pi";
 
 import {
@@ -64,6 +80,23 @@ export const iconLibrary: Record<string, IconType> = {
   reddit: FaReddit,
   telegram: FaTelegram,
   instagram: FaInstagram,
+  // Travel-themed icons
+  compass: PiCompassDuotone,
+  mapPin: PiMapPinDuotone,
+  map: HiOutlineMap,
+  mapFold: PiMapTrifoldDuotone,
+  passport: PiIdentificationCardDuotone,
+  journal: PiBookOpenDuotone,
+  camera: PiCameraDuotone,
+  airplane: PiAirplaneTiltDuotone,
+  backpack: PiBackpackDuotone,
+  mountains: PiMountainsDuotone,
+  suitcase: PiSuitcaseRollingDuotone,
+  globeWest: PiGlobeHemisphereWestDuotone,
+  stamp: PiStampDuotone,
+  signpost: PiSignpostDuotone,
+  path: PiPathDuotone,
+  location: HiOutlineMapPin,
 };
 
 export type IconLibrary = typeof iconLibrary;

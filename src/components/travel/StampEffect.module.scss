@@ -1,0 +1,19 @@
+@keyframes stamp {
+  0% {
+    transform: scale(1.5) rotate(-5deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(0.95) rotate(2deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+.stampEffect {
+  animation: stamp forwards;
+  color: var(--accent-on-background-strong);
+  display: inline-block;
+}

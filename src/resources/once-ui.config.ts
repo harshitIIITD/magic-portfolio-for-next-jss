@@ -72,11 +72,12 @@ const fonts: FontsConfig = {
 };
 
 // default customization applied to the HTML in the main layout.tsx
+// Travel theme: emerald (nature/adventure), orange (sunset/adventure), sand (warm earth tones)
 const style: StyleConfig = {
   theme: "system", // dark | light | system
-  neutral: "gray", // sand | gray | slate | custom
-  brand: "cyan", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom
-  accent: "red", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom
+  neutral: "sand", // sand | gray | slate | custom - warm earth tones for travel aesthetic
+  brand: "emerald", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - nature/adventure green
+  accent: "orange", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - sunset/adventure orange
   solid: "contrast", // color | contrast
   solidStyle: "flat", // flat | plastic
   border: "playful", // rounded | playful | conservative
@@ -119,7 +120,7 @@ const effects: EffectsConfig = {
   },
   dots: {
     display: true,
-    opacity: 40,
+    opacity: 30, // map-like pattern
     size: "2",
     color: "brand-background-strong",
   },
@@ -131,12 +132,12 @@ const effects: EffectsConfig = {
     height: "0.25rem",
   },
   lines: {
-    display: false,
-    opacity: 100,
+    display: true, // latitude/longitude lines for travel theme
+    opacity: 15,
     color: "neutral-alpha-weak",
     size: "16",
     thickness: 1,
-    angle: 45,
+    angle: 90,
   },
 };
 

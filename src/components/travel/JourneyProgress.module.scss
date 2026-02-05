@@ -1,0 +1,31 @@
+.journeyProgress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  pointer-events: none;
+}
+
+.progressBar {
+  height: 2px;
+  background-color: var(--neutral-alpha-weak);
+  width: 100%;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--brand-background-strong),
+    var(--accent-background-strong)
+  );
+  transition: width 0.1s ease-out;
+}
+
+.coordinates {
+  padding: 4px 8px;
+  margin-top: 4px;
+  color: var(--neutral-on-background-weak);
+  font-family: var(--font-code);
+}

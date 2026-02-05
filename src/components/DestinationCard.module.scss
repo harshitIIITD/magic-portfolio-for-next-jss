@@ -1,0 +1,25 @@
+.destinationCard {
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -8px;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      var(--brand-alpha-weak),
+      var(--accent-alpha-weak),
+      transparent
+    );
+    opacity: 0.5;
+  }
+}
+
+.coordinates {
+  font-family: var(--font-code);
+  letter-spacing: -0.02em;
+}

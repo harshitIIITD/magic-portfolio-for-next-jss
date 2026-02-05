@@ -1,0 +1,81 @@
+.journalEntry {
+  position: relative;
+  border-style: double !important;
+  border-width: 3px !important;
+
+  /* Subtle paper texture effect */
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        var(--neutral-alpha-weak) 2px,
+        var(--neutral-alpha-weak) 3px
+      );
+    opacity: 0.03;
+    pointer-events: none;
+    border-radius: inherit;
+  }
+
+  &:hover {
+    border-color: var(--brand-alpha-medium) !important;
+
+    .stampCorner {
+      transform: rotate(0deg) scale(1.1);
+    }
+  }
+}
+
+.stampCorner {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  opacity: 0.6;
+  transform: rotate(15deg);
+  transition: all 0.3s ease;
+}
+
+.imageFrame {
+  position: relative;
+  padding: 8px;
+  background: var(--neutral-alpha-weak);
+  border-radius: 12px;
+
+  /* Polaroid-style frame effect */
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 16px);
+    height: 24px;
+    background: var(--surface-background);
+    z-index: -1;
+  }
+}
+
+.dateStamp {
+  font-family: var(--font-code);
+  padding: 4px 8px;
+  border: 1px dashed var(--neutral-alpha-weak);
+  border-radius: 4px;
+  background: var(--neutral-alpha-weak);
+}
+
+.locationBadge {
+  font-weight: 600;
+}
+
+.entryTitle {
+  font-family: var(--font-heading);
+  color: var(--brand-on-background-strong);
+}
