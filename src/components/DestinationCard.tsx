@@ -77,7 +77,7 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
           <Flex flex={5} direction="column" gap="8">
             {destination && (
               <Flex gap="8" vertical="center">
-                <Badge size="s" variant="neutral">
+                <Badge>
                   {destination}
                 </Badge>
                 {coordinates && (
@@ -136,7 +136,7 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
             {tags && tags.length > 0 && (
               <Flex gap="8" wrap>
                 {tags.map((tag, index) => (
-                  <Badge key={index} size="s" variant="brand">
+                  <Badge key={index}>
                     {tag}
                   </Badge>
                 ))}

@@ -65,7 +65,7 @@ export default function JournalEntry({ post, thumbnail, direction, location }: J
       <Row fillWidth>
         <Column maxWidth={28} paddingY="24" paddingX="l" gap="20" vertical="center">
           {/* Entry header with date and location */}
-          <Flex fillWidth gap="12" wrap vertical="center" justify="space-between">
+          <Flex fillWidth gap="12" wrap vertical="center" horizontal="between">
             <Row gap="24" vertical="center">
               <Row vertical="center" gap="16">
                 <Avatar src={person.avatar} size="s" />
@@ -80,7 +80,7 @@ export default function JournalEntry({ post, thumbnail, direction, location }: J
             </Row>
 
             {entryLocation && (
-              <Badge size="s" variant="brand" className={styles.locationBadge}>
+              <Badge className={styles.locationBadge}>
                 <Flex gap="4" vertical="center">
                   <Icon name="location" size="xs" />
                   <Text size="xs">{entryLocation}</Text>
@@ -99,7 +99,7 @@ export default function JournalEntry({ post, thumbnail, direction, location }: J
             <Flex gap="8" wrap>
               {(Array.isArray(post.metadata.tag) ? post.metadata.tag : [post.metadata.tag]).map(
                 (tag: string, index: number) => (
-                  <Badge key={index} size="s" variant="neutral">
+                  <Badge key={index}>
                     {tag}
                   </Badge>
                 )
