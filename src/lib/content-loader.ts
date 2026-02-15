@@ -178,13 +178,14 @@ export const getAboutData = cache(async () => {
     });
 
     // Group by type
-    const grouped = sections.reduce((acc, section) => {
+    type SectionType = typeof sections[number];
+    const grouped = sections.reduce((acc: Record<string, SectionType[]>, section: SectionType) => {
       if (!acc[section.type]) {
         acc[section.type] = [];
       }
       acc[section.type].push(section);
       return acc;
-    }, {} as Record<string, typeof sections>);
+    }, {} as Record<string, SectionType[]>);
 
     return grouped;
   } catch (error) {
