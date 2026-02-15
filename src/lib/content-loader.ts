@@ -63,7 +63,7 @@ export const getProjectSlugs = cache(async () => {
       where: { published: true },
       select: { slug: true },
     });
-    return projects.map((p) => p.slug);
+    return projects.map((p: { slug: string }) => p.slug);
   } catch (error) {
     console.error('Error fetching project slugs:', error);
     return [];
@@ -127,7 +127,7 @@ export const getBlogPostSlugs = cache(async () => {
       where: { published: true },
       select: { slug: true },
     });
-    return posts.map((p) => p.slug);
+    return posts.map((p: { slug: string }) => p.slug);
   } catch (error) {
     console.error('Error fetching blog post slugs:', error);
     return [];
