@@ -60,7 +60,7 @@ const home: Home = {
   label: "Home",
   title: `India Travel Chronicles - ${person.name}`,
   description: `Exploring India's diversity through travel stories, cultural insights, and photography`,
-  headline: <>Discovering India, One Journey at a Time</>,
+  headline: <>17,000 Kilometers Across India's Soul</>,
   featured: {
     display: true,
     title: (
@@ -72,12 +72,12 @@ const home: Home = {
         </Text>
       </Row>
     ),
-    href: "/work/building-once-ui-a-customizable-design-system",
+    href: "/work/ladakh-little-tibet-himalayas",
   },
   subline: (
     <>
-    I'm Priya, a travel storyteller exploring the <Text as="span" size="xl" weight="strong">incredible diversity</Text> of India,
-    <br /> from Himalayan peaks to coastal paradises, ancient temples to modern cities.
+    I'm Priya, a travel storyteller exploring the <Text as="span" size="xl" weight="strong">incredible diversity</Text> of India.
+    <br />7 years · 28 states · 8 union territories · 10,000+ photographs documenting our nation's soul.
 </>
   ),
 };
@@ -103,10 +103,12 @@ const about: About = {
     title: "Namaste",
     description: (
       <>
-        Based in Mumbai, I'm a travel writer and photographer passionate about showcasing
-        India's incredible diversity. From the snow-capped Himalayas to Kerala's backwaters,
-        from Rajasthan's golden deserts to Northeast's lush valleys, I document the colors,
-        flavors, and stories that make India extraordinary.
+        Based between Mumbai and the road, I've spent the last 7 years traversing India's
+        incredible diversity. What started as a solo backpacking trip to Ladakh in 2017
+        has become a full-time passion - documenting stories, faces, and flavors that make
+        each corner unique. From chai with monks in Tawang to photographing silk weavers in
+        Varanasi, from tracking tigers in Bandhavgarh to dancing at Hornbill Festival in
+        Nagaland, every journey reveals new layers of this extraordinary country.
       </>
     ),
   },
@@ -117,39 +119,88 @@ const about: About = {
       {
         company: "Incredible India Magazine",
         timeframe: "2022 - Present",
-        role: "Travel Writer & Photographer",
+        role: "Senior Travel Writer & Photographer",
         achievements: [
           <>
-            Documented 28 states and 8 union territories, covering heritage sites, cuisines,
-            festivals, and local traditions through 200+ published articles and 5000+ photographs.
+            Led 15+ major travel assignments across all 6 geographical regions of India,
+            producing in-depth travel guides covering UNESCO World Heritage Sites including
+            Taj Mahal, Hampi ruins, Khajuraho temples, Ajanta-Ellora caves, and Konark Sun Temple.
           </>,
           <>
-            Created immersive travel guides for UNESCO World Heritage Sites including Taj Mahal,
-            Hampi, Khajuraho, and Ajanta-Ellora Caves, increasing visitor engagement by 45%.
+            Created comprehensive cultural documentation of major festivals: Durga Puja (Kolkata),
+            Pushkar Camel Fair (Rajasthan), Onam (Kerala), and Hornbill Festival (Nagaland),
+            with articles featured in National Geographic India and Travel+Leisure India.
+          </>,
+          <>
+            Built portfolio of 10,000+ photographs showcasing India's architectural heritage,
+            diverse landscapes, regional festivals, and daily life across 28 states and 8 union territories.
           </>,
         ],
         images: [
-          // optional: leave the array empty if you don't want to display images
           {
             src: "/images/projects/project-01/cover-01.jpg",
-            alt: "India Travel Photography",
+            alt: "India Travel Photography Portfolio",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        company: "Regional Heritage Tours",
-        timeframe: "2019 - 2022",
-        role: "Cultural Guide & Content Creator",
+        company: "Himalayan Trails Expedition",
+        timeframe: "2020 - 2021",
+        role: "Documentary Photographer & Writer",
         achievements: [
           <>
-            Led experiential tours focusing on regional cuisines, textile traditions, and
-            classical arts across South India, Rajasthan, and Northeast regions.
+            Completed 12-month expedition documenting life in high-altitude Himalayan regions:
+            Ladakh, Spiti Valley, Uttarakhand, Sikkim, and Arunachal Pradesh, covering 15,000+ kilometers.
           </>,
           <>
-            Built digital archive of 150+ traditional crafts and artisan stories, helping
-            preserve intangible cultural heritage.
+            Created photographic essay "Reflections in the High Desert" featuring Buddhist monasteries,
+            mountain communities, and traditional practices at elevations between 10,000-17,000 feet.
+          </>,
+          <>
+            Documented climate change impacts on Himalayan communities for environmental NGO,
+            highlighting challenges faced by mountain villages and monasteries.
+          </>,
+        ],
+        images: [],
+      },
+      {
+        company: "Heritage Crafts Documentation Project",
+        timeframe: "2018 - 2019",
+        role: "Cultural Anthropologist & Photographer",
+        achievements: [
+          <>
+            Traveled 8,000+ km documenting traditional Indian crafts: Banarasi silk weaving (Varanasi),
+            Kutch embroidery (Gujarat), Madhubani painting (Bihar), and Chola bronze casting (Tamil Nadu).
+          </>,
+          <>
+            Interviewed 50+ master artisans across 12 states, capturing their stories, techniques,
+            and concerns about vanishing traditional crafts and the challenges of preserving heritage skills.
+          </>,
+          <>
+            Published coffee-table book "Hands of India: Stories in Thread and Clay" featuring
+            150+ photographs and narratives celebrating India's artisan communities.
+          </>,
+        ],
+        images: [],
+      },
+      {
+        company: "South India Backpacking Circuit",
+        timeframe: "2017 - 2018",
+        role: "Independent Travel Blogger",
+        achievements: [
+          <>
+            Completed 8-month solo journey through South India covering Tamil Nadu, Kerala,
+            Karnataka, Andhra Pradesh, and Telangana, focusing on sustainable travel and cultural immersion.
+          </>,
+          <>
+            Created popular blog series "Temple Towns & Beach Villages" reaching 500,000+ readers,
+            featuring detailed guides to lesser-known destinations, homestay experiences, and regional cuisines.
+          </>,
+          <>
+            Specialized in authentic local experiences including cooking classes with village families,
+            traditional Kathakali and Bharatanatyam performances, and Ayurvedic wellness practices.
           </>,
         ],
         images: [],
@@ -162,11 +213,15 @@ const about: About = {
     institutions: [
       {
         name: "University of Delhi",
-        description: <>Studied History and Anthropology, specializing in Indian cultural studies.</>,
+        description: <>Studied History and Anthropology with specialization in Indian cultural studies and heritage preservation.</>,
       },
       {
         name: "National Institute of Travel & Tourism",
-        description: <>Certified Travel & Tourism Management, Heritage Conservation.</>,
+        description: <>Certified in Travel & Tourism Management, Heritage Conservation, and Cultural Documentation.</>,
+      },
+      {
+        name: "Delhi School of Photography",
+        description: <>Advanced Photography Course specializing in documentary photography, visual storytelling, and drone videography.</>,
       },
     ],
   },
@@ -175,25 +230,32 @@ const about: About = {
     title: "Expertise",
     skills: [
       {
-        title: "Travel Photography",
+        title: "Regional Photography & Visual Storytelling",
         description: (
-          <>Capturing India's architectural marvels, festivals, landscapes, and people through visual storytelling.</>
+          <>Specialized in capturing India's diverse landscapes, architectural marvels, vibrant festivals, and intimate portraits of local communities. Expert in low-light temple photography, dynamic festival action shots, and documentary-style storytelling that reveals cultural depth.</>
         ),
         tags: [
           {
-            name: "Photography",
+            name: "Documentary Photography",
+            icon: "camera",
+          },
+          {
+            name: "Travel Photography",
             icon: "camera",
           },
           {
             name: "Drone Videography",
             icon: "airplane",
           },
+          {
+            name: "Photo Editing",
+            icon: "camera",
+          },
         ],
-        // optional: leave the array empty if you don't want to display images
         images: [
           {
             src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Travel Photography",
+            alt: "Travel Photography Portfolio",
             width: 16,
             height: 9,
           },
@@ -206,47 +268,128 @@ const about: About = {
         ],
       },
       {
-        title: "Regional Indian Cuisines",
+        title: "Regional Indian Cuisines & Food Culture",
         description: (
-          <>Expert in identifying and documenting regional food traditions from Kashmir to Kanyakumari.</>
+          <>Deep knowledge of India's culinary diversity from Kashmiri Wazwan to Chettinad cuisine, from Bengali sweets to Goan seafood. Documented street food cultures in 15+ cities including Delhi, Mumbai, Kolkata, Chennai, and Amritsar, with expertise in food photography and culinary storytelling.</>
         ),
         tags: [
           {
-            name: "Food Culture",
+            name: "Food Photography",
             icon: "map",
           },
           {
-            name: "Street Food",
+            name: "Culinary Tours",
             icon: "mapPin",
           },
+          {
+            name: "Street Food Culture",
+            icon: "map",
+          },
+          {
+            name: "Recipe Documentation",
+            icon: "journal",
+          },
         ],
-        // optional: leave the array empty if you don't want to display images
         images: [],
       },
       {
-        title: "Digital Storytelling",
+        title: "Indian Classical Arts & Performance",
         description: (
-          <>Creating immersive travel content through blogs, videos, and interactive maps.</>
+          <>Documented Indian classical dance forms including Bharatanatyam, Kathak, Odissi, Kathakali, and Manipuri, along with classical music traditions, folk performances, and contemporary interpretations. Experienced in capturing the nuances of performance art and cultural expression.</>
         ),
         tags: [
           {
-            name: "Content Creation",
-            icon: "journal",
-          },
-          {
-            name: "Video Editing",
+            name: "Cultural Documentation",
             icon: "camera",
           },
+          {
+            name: "Performance Photography",
+            icon: "camera",
+          },
+          {
+            name: "Arts Writing",
+            icon: "journal",
+          },
         ],
-        // optional: leave the array empty if you don't want to display images
+        images: [],
+      },
+      {
+        title: "Indian Architecture & UNESCO Sites",
+        description: (
+          <>Expert knowledge of Indian architectural styles from Mughal-era monuments to Dravidian temples, colonial architecture to modern India. Visited and documented 25+ UNESCO World Heritage Sites including Taj Mahal, Hampi, Khajuraho, Ajanta-Ellora, Fatehpur Sikri, and Sanchi Stupa.</>
+        ),
+        tags: [
+          {
+            name: "Architectural Photography",
+            icon: "camera",
+          },
+          {
+            name: "Heritage Documentation",
+            icon: "map",
+          },
+          {
+            name: "Historical Research",
+            icon: "journal",
+          },
+        ],
         images: [
           {
             src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Digital Content",
+            alt: "Architectural Photography",
             width: 16,
             height: 9,
           },
         ],
+      },
+      {
+        title: "Adventure & Outdoor Activities",
+        description: (
+          <>Experienced in trekking Himalayan trails (Markha Valley, Chadar Trek, Valley of Flowers), wildlife photography in national parks (Bandhavgarh, Ranthambore, Kaziranga), water sports on Indian coasts, and desert expeditions in Thar and Rann of Kutch. Comfortable in extreme weather and remote locations.</>
+        ),
+        tags: [
+          {
+            name: "Trekking",
+            icon: "mapPin",
+          },
+          {
+            name: "Wildlife Photography",
+            icon: "camera",
+          },
+          {
+            name: "Adventure Travel",
+            icon: "airplane",
+          },
+          {
+            name: "Nature Documentation",
+            icon: "map",
+          },
+        ],
+        images: [],
+      },
+      {
+        title: "Cultural Anthropology & Storytelling",
+        description: (
+          <>Skilled in conducting respectful cultural documentation, in-depth interviews with local communities, understanding social contexts, and translating complex cultural experiences into engaging narratives for global audiences. Fluent in English, Hindi, and Bengali with working knowledge of regional languages.</>
+        ),
+        tags: [
+          {
+            name: "Cultural Research",
+            icon: "journal",
+          },
+          {
+            name: "Interview Techniques",
+            icon: "journal",
+          },
+          {
+            name: "Travel Writing",
+            icon: "journal",
+          },
+          {
+            name: "Multimedia Storytelling",
+            icon: "camera",
+          },
+        ],
+        images: [],
       },
     ],
   },
@@ -279,43 +422,83 @@ const gallery: Gallery = {
   // These are placeholder images, replace with your own
   images: [
     {
-      src: "/images/gallery/horizontal-1.jpg",
-      alt: "image",
+      src: "/images/gallery/taj-mahal-sunrise.jpg",
+      alt: "Taj Mahal at sunrise with reflection in fountain",
       orientation: "horizontal",
     },
     {
-      src: "/images/gallery/vertical-4.jpg",
-      alt: "image",
+      src: "/images/gallery/indian-woman-portrait.jpg",
+      alt: "Portrait of Indian woman in colorful traditional sari with jewelry",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/horizontal-3.jpg",
-      alt: "image",
+      src: "/images/gallery/kerala-backwaters-wide.jpg",
+      alt: "Traditional houseboat in Kerala backwaters surrounded by palm trees",
       orientation: "horizontal",
     },
     {
-      src: "/images/gallery/vertical-1.jpg",
-      alt: "image",
+      src: "/images/gallery/temple-gopuram-details.jpg",
+      alt: "Intricate South Indian temple gopuram tower with colorful deities",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/vertical-2.jpg",
-      alt: "image",
+      src: "/images/gallery/rajasthan-desert-panorama.jpg",
+      alt: "Golden sand dunes of Thar Desert at sunset",
+      orientation: "horizontal",
+    },
+    {
+      src: "/images/gallery/spice-market-overhead.jpg",
+      alt: "Overhead view of colorful spices in wooden containers at market",
       orientation: "vertical",
     },
     {
-      src: "/images/gallery/horizontal-2.jpg",
-      alt: "image",
+      src: "/images/gallery/varanasi-ghats-evening.jpg",
+      alt: "Varanasi ghats along Ganges river at evening aarti ceremony",
       orientation: "horizontal",
     },
     {
-      src: "/images/gallery/horizontal-4.jpg",
-      alt: "image",
+      src: "/images/gallery/sadhu-portrait.jpg",
+      alt: "Holy sadhu with traditional tilak markings and marigold garlands",
+      orientation: "vertical",
+    },
+    {
+      src: "/images/gallery/mumbai-street-scene.jpg",
+      alt: "Busy Mumbai street scene with colorful buildings and auto-rickshaws",
       orientation: "horizontal",
     },
     {
-      src: "/images/gallery/vertical-3.jpg",
-      alt: "image",
+      src: "/images/gallery/kathakali-dancer-closeup.jpg",
+      alt: "Close-up of Kathakali dancer with elaborate makeup and costume",
+      orientation: "vertical",
+    },
+    {
+      src: "/images/gallery/darjeeling-tea-gardens.jpg",
+      alt: "Rolling tea plantations in Darjeeling with Himalayan mountains backdrop",
+      orientation: "horizontal",
+    },
+    {
+      src: "/images/gallery/monastery-prayer-flags.jpg",
+      alt: "Colorful Buddhist prayer flags at Himalayan monastery",
+      orientation: "vertical",
+    },
+    {
+      src: "/images/gallery/goa-beach-fishing-boats.jpg",
+      alt: "Traditional colorful fishing boats on Goan beach at dawn",
+      orientation: "horizontal",
+    },
+    {
+      src: "/images/gallery/indian-street-vendor.jpg",
+      alt: "Street food vendor with cart selling traditional snacks",
+      orientation: "vertical",
+    },
+    {
+      src: "/images/gallery/hampi-boulder-landscape.jpg",
+      alt: "Ancient ruins of Hampi with dramatic boulder landscape",
+      orientation: "horizontal",
+    },
+    {
+      src: "/images/gallery/holi-celebration-action.jpg",
+      alt: "Person throwing colored powder during Holi festival celebration",
       orientation: "vertical",
     },
   ],
