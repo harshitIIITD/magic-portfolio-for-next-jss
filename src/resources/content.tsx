@@ -15,7 +15,7 @@ const person: Person = {
 const newsletter: Newsletter = {
   display: true,
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
-  description: <>My weekly newsletter about creativity and engineering</>,
+  description: <>My weekly travel stories, destination guides, and photography from across India's diverse regions</>,
 };
 
 const social: Social = [
@@ -23,27 +23,21 @@ const social: Social = [
   // Import new icons in /once-ui/icons.ts
   // Set essentials: true for links you want to show on the about page
   {
-    name: "GitHub",
-    icon: "github",
-    link: "https://github.com/once-ui-system",
+    name: "Instagram",
+    icon: "instagram",
+    link: "https://www.instagram.com/bkmanthan",
     essential: true,
   },
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/in/bkmanthan",
     essential: true,
-  },
-  {
-    name: "Instagram",
-    icon: "instagram",
-    link: "https://www.instagram.com/once_ui/",
-    essential: false,
   },
   {
     name: "Threads",
     icon: "threads",
-    link: "https://www.threads.com/@once_ui",
+    link: "https://www.threads.com/@bkmanthan",
     essential: true,
   },
   {
@@ -76,7 +70,7 @@ const home: Home = {
   },
   subline: (
     <>
-    I'm Priya, a travel storyteller exploring the <Text as="span" size="xl" weight="strong">incredible diversity</Text> of India.
+    I'm BK, a travel storyteller exploring the <Text as="span" size="xl" weight="strong">incredible diversity</Text> of India.
     <br />7 years · 28 states · 8 union territories · 10,000+ photographs documenting our nation's soul.
 </>
   ),

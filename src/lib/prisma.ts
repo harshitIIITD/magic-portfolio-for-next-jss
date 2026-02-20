@@ -16,7 +16,7 @@ declare global {
 
 // Create a singleton instance of PrismaClient
 export const prisma = global.prisma || new PrismaClient({
-  log: process.env.NODE_ENV === 'development' ? ['query', 'error', 'warn'] : ['error'],
+  log: process.env.NODE_ENV === 'development' ? ['error'] : ['error'],
 });
 
 // In development, save the instance to global to prevent multiple instances

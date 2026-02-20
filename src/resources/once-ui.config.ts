@@ -37,13 +37,14 @@ const protectedRoutes: ProtectedRoutesConfig = {
 };
 
 // Import and set font for each variant
-import { Geist } from "next/font/google";
-import { Geist_Mono } from "next/font/google";
+import { Playfair_Display, Geist, Geist_Mono } from "next/font/google";
 
-const heading = Geist({
+const heading = Playfair_Display({
   variable: "--font-heading",
   subsets: ["latin"],
   display: "swap",
+  weight: ["400", "500", "600", "700", "800", "900"],
+  style: ["normal", "italic"],
 });
 
 const body = Geist({
@@ -72,15 +73,15 @@ const fonts: FontsConfig = {
 };
 
 // default customization applied to the HTML in the main layout.tsx
-// India travel theme: saffron/orange (spirituality, courage), magenta (festivals), gray (marble/stone)
+// India travel theme: golden amber (warmth, adventure), cyan/teal (Himalayan lakes, sky), sand (earth tones)
 const style: StyleConfig = {
   theme: "system", // dark | light | system
-  neutral: "gray", // sand | gray | slate | custom - marble/stone aesthetic for India
-  brand: "orange", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - saffron/marigold for India
-  accent: "magenta", // blue | indigo | violet | magenta | pink | red | orange | yellow | moss | green | emerald | aqua | cyan | custom - vibrant festival colors
+  neutral: "sand", // warmer earth tones for travel aesthetic
+  brand: "yellow", // warm amber/golden - sunsets, marigolds, warm India light
+  accent: "cyan", // teal/turquoise - Himalayan lakes, sky, ocean coasts
   solid: "contrast", // color | contrast
   solidStyle: "flat", // flat | plastic
-  border: "playful", // rounded | playful | conservative
+  border: "rounded", // rounded | playful | conservative
   surface: "translucent", // filled | translucent
   transition: "all", // all | micro | macro
   scaling: "100", // 90 | 95 | 100 | 105 | 110
@@ -108,21 +109,21 @@ const effects: EffectsConfig = {
     radius: 100,
   },
   gradient: {
-    display: true, // enable for vibrant India colors
-    opacity: 30,
+    display: true,
+    opacity: 25,
     x: 50,
     y: 60,
     width: 100,
     height: 50,
     tilt: 0,
-    colorStart: "accent-background-strong", // gold/magenta
-    colorEnd: "brand-background-strong", // saffron to create vibrant gradient
+    colorStart: "brand-background-strong", // warm golden
+    colorEnd: "accent-background-strong", // teal/cyan
   },
   dots: {
     display: true,
-    opacity: 20, // rangoli-dot feel
-    size: "3", // larger dots for Indian aesthetic
-    color: "accent-background-strong", // accent color for dots
+    opacity: 15,
+    size: "3",
+    color: "brand-alpha-medium",
   },
   grid: {
     display: false,
@@ -132,12 +133,12 @@ const effects: EffectsConfig = {
     height: "0.25rem",
   },
   lines: {
-    display: true, // mandala-style patterns for India theme
+    display: false,
     opacity: 12,
     color: "brand-alpha-weak",
-    size: "24", // larger for mandala patterns
-    thickness: 2, // thicker lines
-    angle: 45, // diagonal for different aesthetic
+    size: "24",
+    thickness: 2,
+    angle: 45,
   },
 };
 
@@ -188,17 +189,17 @@ const mailchimp: MailchimpConfig = {
 // default schema data
 const schema: SchemaConfig = {
   logo: "",
-  type: "Organization",
-  name: "Once UI",
+  type: "Person",
+  name: "BK Manthan",
   description: home.description,
-  email: "lorant@once-ui.com",
+  email: "example@gmail.com",
 };
 
 // social links
 const sameAs: SameAsConfig = {
-  threads: "https://www.threads.com/@once_ui",
-  linkedin: "https://www.linkedin.com/company/once-ui/",
-  discord: "https://discord.com/invite/5EyAQ4eNdS",
+  threads: "https://www.threads.com/@bkmanthan",
+  linkedin: "https://www.linkedin.com/in/bkmanthan",
+  discord: "",
 };
 
 // social sharing configuration for blog posts
@@ -208,8 +209,8 @@ const socialSharing: SocialSharingConfig = {
     x: true,
     linkedin: true,
     facebook: false,
-    pinterest: false,
-    whatsapp: false,
+    pinterest: true,
+    whatsapp: true,
     reddit: false,
     telegram: false,
     email: true,

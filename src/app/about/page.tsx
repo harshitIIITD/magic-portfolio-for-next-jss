@@ -1,10 +1,12 @@
 import {
   Avatar,
+  Badge,
   Button,
   Column,
   Heading,
   Icon,
   IconButton,
+  Line,
   Media,
   Tag,
   Text,
@@ -194,6 +196,29 @@ export default function About() {
                 )}
               </Row>
             )}
+
+            {/* Travel stat chips */}
+            <Row
+              className={styles.blockAlign}
+              paddingTop="12"
+              paddingBottom="4"
+              gap="8"
+              wrap
+              fitWidth
+            >
+              <Badge background="brand-alpha-weak" paddingX="12" paddingY="6" onBackground="brand-strong" textVariant="label-default-s" arrow={false}>
+                28 States
+              </Badge>
+              <Badge background="accent-alpha-weak" paddingX="12" paddingY="6" onBackground="accent-strong" textVariant="label-default-s" arrow={false}>
+                7 Years Traveling
+              </Badge>
+              <Badge background="brand-alpha-weak" paddingX="12" paddingY="6" onBackground="brand-strong" textVariant="label-default-s" arrow={false}>
+                10,000+ Photos
+              </Badge>
+              <Badge background="accent-alpha-weak" paddingX="12" paddingY="6" onBackground="accent-strong" textVariant="label-default-s" arrow={false}>
+                17,000+ km
+              </Badge>
+            </Row>
           </Column>
 
           {about.intro.display && (
@@ -204,12 +229,18 @@ export default function About() {
 
           {about.work.display && (
             <>
+              <Line background="brand-alpha-medium" marginBottom="40" />
               <Heading as="h2" id={about.work.title} variant="display-strong-s" marginBottom="m">
                 {about.work.title}
               </Heading>
               <Column fillWidth gap="l" marginBottom="40">
                 {about.work.experiences.map((experience, index) => (
-                  <Column key={`${experience.company}-${experience.role}-${index}`} fillWidth>
+                  <Column
+                    key={`${experience.company}-${experience.role}-${index}`}
+                    fillWidth
+                    paddingLeft="16"
+                    style={{ borderLeft: "3px solid var(--brand-alpha-medium)" }}
+                  >
                     <Row fillWidth horizontal="between" vertical="end" marginBottom="4">
                       <Text id={experience.company} variant="heading-strong-l">
                         {experience.company}

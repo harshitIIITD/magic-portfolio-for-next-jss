@@ -26,6 +26,13 @@ export async function generateMetadata() {
   });
 }
 
+const travelStats = [
+  { value: "17,000+", label: "Kilometers" },
+  { value: "7 Years", label: "On the Road" },
+  { value: "28 States", label: "Explored" },
+  { value: "10,000+", label: "Photographs" },
+];
+
 export default function Home() {
   return (
     <Column maxWidth="m" gap="xl" paddingY="12" horizontal="center">
@@ -100,6 +107,40 @@ export default function Home() {
           </RevealFx>
         </Column>
       </Column>
+
+      {/* Travel Stats Bar */}
+      <RevealFx translateY="8" delay={0.5} fillWidth>
+        <Row
+          fillWidth
+          gap="4"
+          wrap
+          horizontal="center"
+          paddingX="12"
+          paddingY="4"
+        >
+          {travelStats.map((stat, index) => (
+            <Column
+              key={index}
+              horizontal="center"
+              align="center"
+              padding="20"
+              gap="4"
+              background="brand-alpha-weak"
+              border="brand-alpha-medium"
+              radius="l"
+              style={{ flex: "1", minWidth: "140px" }}
+            >
+              <Heading variant="display-strong-s" onBackground="brand-strong">
+                {stat.value}
+              </Heading>
+              <Text variant="label-default-s" onBackground="neutral-weak">
+                {stat.label}
+              </Text>
+            </Column>
+          ))}
+        </Row>
+      </RevealFx>
+
       <RevealFx translateY="16" delay={0.6}>
         <Projects range={[1, 1]} />
       </RevealFx>
@@ -111,7 +152,7 @@ export default function Home() {
           <Row fillWidth gap="24" marginTop="40" s={{ direction: "column" }}>
             <Row flex={1} paddingLeft="l" paddingTop="24">
               <Heading as="h2" variant="display-strong-xs" wrap="balance">
-                Latest from the blog
+                Latest from the Yatra Journal
               </Heading>
             </Row>
             <Row flex={3} paddingX="20">

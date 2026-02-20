@@ -6,18 +6,25 @@
     "export": "next export",
     "build": "prisma generate && next build",
     "postinstall": "prisma generate",
+    "seed": "tsx prisma/seed.ts",
     "biome-write": "npx @biomejs/biome format --write .",
     "start": "next start",
     "lint": "next lint"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",
     "@next/mdx": "^16.0.10",
     "@once-ui-system/core": "^1.5.6",
-    "@prisma/client": "^7.3.0",
+    "@prisma/client": "^5.21.1",
+    "@tiptap/react": "^3.20.0",
+    "@tiptap/starter-kit": "^3.20.0",
     "bcryptjs": "^3.0.3",
     "classnames": "^2.5.1",
     "cookie": "^1.0.2",
+    "date-fns": "^4.1.0",
     "gray-matter": "^4.0.3",
     "jsonwebtoken": "^9.0.3",
     "lint-staged": "^16.1.5",
@@ -25,8 +32,11 @@
     "next-mdx-remote": "^6.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-dropzone": "^15.0.0",
     "react-icons": "^5.5.0",
     "sass": "^1.86.3",
+    "sharp": "^0.34.5",
+    "slugify": "^1.6.6",
     "transliteration": "^2.3.5",
     "zod": "^4.3.6"
   },
@@ -40,7 +50,8 @@
     "@types/react-dom": "^19.0.5",
     "dotenv": "^16.6.1",
     "eslint": "^9.25.0",
-    "prisma": "^7.3.0",
+    "prisma": "^5.21.1",
+    "tsx": "^4.21.0",
     "typescript": "^5.8.3",
     "tzdata": "^1.0.44"
   }

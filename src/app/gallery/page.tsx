@@ -1,4 +1,4 @@
-import { Flex, Meta, Schema } from "@once-ui-system/core";
+import { Column, Flex, Heading, Line, Meta, Schema, Text } from "@once-ui-system/core";
 import GalleryView from "@/components/gallery/GalleryView";
 import { baseURL, gallery, person } from "@/resources";
 
@@ -14,7 +14,7 @@ export async function generateMetadata() {
 
 export default function Gallery() {
   return (
-    <Flex maxWidth="l">
+    <Flex maxWidth="l" direction="column" gap="xl">
       <Schema
         as="webPage"
         baseURL={baseURL}
@@ -28,6 +28,15 @@ export default function Gallery() {
           image: `${baseURL}${person.avatar}`,
         }}
       />
+      <Column fillWidth gap="16" paddingBottom="8">
+        <Heading variant="display-strong-l" wrap="balance">
+          {gallery.title}
+        </Heading>
+        <Text variant="heading-default-l" onBackground="neutral-weak" wrap="balance">
+          {gallery.description}
+        </Text>
+        <Line background="brand-alpha-medium" marginTop="8" />
+      </Column>
       <GalleryView />
     </Flex>
   );
