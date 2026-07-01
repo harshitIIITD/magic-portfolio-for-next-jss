@@ -1,54 +1,166 @@
-/* :root {
-  /*
-  /* Example setup for custom colors */
-/* Generate at: https://once-ui.com/customize */
-/*
-  --scheme-brand-100: #08002f;
-  --scheme-brand-200:  #04025c;
-  --scheme-brand-300:  #1f398e;
-  --scheme-brand-400:  #3856ae;
-  --scheme-brand-500:  #5071cc;
-  --scheme-brand-600:  #6f94f1;
-  --scheme-brand-700:  #8db3ff;
-  --scheme-brand-800:  #b2dbff;
-  --scheme-brand-900:  #bfe8ff;
-  --scheme-brand-1000: #ccf6ff;
-  --scheme-brand-1100: #d2fcff;
-  --scheme-brand-1200: #d2fcff;
-  --scheme-brand-600-10: rgba(111,148,241,0.1);
-  --scheme-brand-600-30: rgba(111,148,241,0.3);
-  --scheme-brand-600-50: rgba(111,148,241,0.5);
+/* Journey Beyond Animations */
+@keyframes fly {
+  0% {
+    transform: translate(-10vw, 0) scale(1);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.9;
+  }
+  92% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(112vw, -32vh) scale(0.35);
+    opacity: 0;
+  }
+}
 
-  --scheme-accent-100:  #030b10;
-  --scheme-accent-200:  #0d181d;
-  --scheme-accent-300:  #364248;
-  --scheme-accent-400:  #505d64;
-  --scheme-accent-500:  #69777e;
-  --scheme-accent-600:  #8a989f;
-  --scheme-accent-700:  #a8b7bf;
-  --scheme-accent-800:  #c8d7df;
-  --scheme-accent-900:  #d5e4ec;
-  --scheme-accent-1000: #e2f1f9;
-  --scheme-accent-1100: #e9f8ff;
-  --scheme-accent-1200: #efffff;
-  --scheme-accent-600-10: rgba(138,152,159,0.1);
-  --scheme-accent-600-30: rgba(138,152,159,0.3);
-  --scheme-accent-600-50: rgba(138,152,159,0.5);
+@keyframes drift {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(3vw);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
 
-  --scheme-neutral-100:  #020b10;
-  --scheme-neutral-200:  #0b181d;
-  --scheme-neutral-300:  #344248;
-  --scheme-neutral-400:  #4f5d64;
-  --scheme-neutral-500:  #68777e;
-  --scheme-neutral-600:  #89989f;
-  --scheme-neutral-700:  #a7b7be;
-  --scheme-neutral-800:  #c7d7df;
-  --scheme-neutral-900:  #d4e4ec;
-  --scheme-neutral-1000: #e1f2f9;
-  --scheme-neutral-1100: #e7f8ff;
-  --scheme-neutral-1200: #eeffff;
-  --scheme-neutral-600-10: rgba(137,152,159,0.1);
-  --scheme-neutral-600-30: rgba(137,152,159,0.3);
-  --scheme-neutral-600-50: rgba(137,152,159,0.5);
-  /*
-}*/
+@keyframes cueMove {
+  0% {
+    top: 0;
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.2;
+  }
+  100% {
+    top: 46px;
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Bird Layer */
+.bird-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  overflow: hidden;
+}
+
+.bird {
+  position: absolute;
+  width: 34px;
+  height: 14px;
+  opacity: 0;
+  animation-name: fly;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.bird svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.bird path {
+  stroke: rgba(255, 251, 243, 0.85);
+  stroke-width: 2.4;
+  fill: none;
+  stroke-linecap: round;
+}
+
+.bird.b1 {
+  top: 12%;
+  animation-duration: 26s;
+  animation-delay: 0s;
+}
+.bird.b2 {
+  top: 18%;
+  animation-duration: 32s;
+  animation-delay: 4s;
+}
+.bird.b3 {
+  top: 9%;
+  animation-duration: 22s;
+  animation-delay: 9s;
+}
+.bird.b4 {
+  top: 24%;
+  animation-duration: 38s;
+  animation-delay: 2s;
+}
+.bird.b5 {
+  top: 15%;
+  animation-duration: 29s;
+  animation-delay: 14s;
+}
+.bird.b6 {
+  top: 20%;
+  animation-duration: 34s;
+  animation-delay: 19s;
+}
+.bird.b7 {
+  top: 8%;
+  animation-duration: 24s;
+  animation-delay: 23s;
+}
+.bird.b8 {
+  top: 27%;
+  animation-duration: 40s;
+  animation-delay: 7s;
+}
+
+/* Cloud animations */
+.cloud {
+  position: absolute;
+  background: radial-gradient(closest-side, rgba(255, 251, 243, 0.95), rgba(255, 251, 243, 0));
+  border-radius: 50%;
+  filter: blur(2px);
+  animation: drift 60s linear infinite;
+}
+
+/* Scroll cue */
+.scroll-cue {
+  position: absolute;
+  width: 1px;
+  height: 52px;
+  background: linear-gradient(180deg, rgba(22, 35, 58, 0.65), rgba(22, 35, 58, 0));
+}
+
+.scroll-cue::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background: var(--ink-navy, #16233a);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  animation: cueMove 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bird,
+  .cloud,
+  .scroll-cue::after {
+    animation: none !important;
+    opacity: 0.6;
+  }
+}

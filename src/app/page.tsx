@@ -1,171 +1,106 @@
-import {
-  Heading,
-  Text,
-  Button,
-  Avatar,
-  RevealFx,
-  Column,
-  Badge,
-  Row,
-  Schema,
-  Meta,
-  Line,
-} from "@once-ui-system/core";
-import { home, about, person, baseURL, routes } from "@/resources";
-import { Mailchimp } from "@/components";
-import { Projects } from "@/components/work/Projects";
-import { Posts } from "@/components/blog/Posts";
+'use client';
 
-export async function generateMetadata() {
-  return Meta.generate({
-    title: home.title,
-    description: home.description,
-    baseURL: baseURL,
-    path: home.path,
-    image: home.image,
-  });
-}
-
-const travelStats = [
-  { value: "17,000+", label: "Kilometers" },
-  { value: "7 Years", label: "On the Road" },
-  { value: "28 States", label: "Explored" },
-  { value: "10,000+", label: "Photographs" },
-];
+import { Meta, Schema } from "@once-ui-system/core";
+import { home, about, person, baseURL } from "@/resources";
+import { BirdAnimation, JourneySection, ScrollCue } from "@/components/journey";
 
 export default function Home() {
+  const chapterGradients = [
+    {
+      id: 'ch1',
+      number: 'Dawn · first light',
+      title: 'Journey Within',
+      description: 'Before the road offers anything to look at, it asks something of you first — to sit with the quiet, to notice which thoughts follow you out of the house and which ones you finally set down at the door. The furthest journeys begin as a stillness, long before the first step is taken.',
+      gradient: 'linear-gradient(180deg, #F6D9C6 0%, #F2B880 55%, #E8895E 100%)',
+      textColor: '#16233A',
+      align: 'left' as const,
+    },
+    {
+      id: 'ch2',
+      number: 'Golden hour · looking back',
+      title: 'From the Memory Lane',
+      description: 'Every mile forward drags a little of the past along with it — a doorway you once knew, a voice that still answers when you\'re not really calling. Travel doesn\'t erase memory; it holds it up to a warmer light, until even the ordinary years start to glow like this sky.',
+      gradient: 'linear-gradient(180deg, #F2B880 0%, #E8895E 55%, #C9678A 100%)',
+      textColor: '#2A1420',
+      align: 'right' as const,
+    },
+    {
+      id: 'ch3',
+      number: 'Twilight · other senses',
+      title: 'Beyond Visuals',
+      description: 'Some places are felt more than seen — the weight of air before rain, a language spoken too fast to translate, the particular silence of a town after its lights go out. What the eyes can\'t hold, the rest of you remembers anyway.',
+      gradient: 'linear-gradient(180deg, #C9678A 0%, #6C5B9E 55%, #3B3775 100%)',
+      textColor: '#F3EEFB',
+      align: 'left' as const,
+    },
+    {
+      id: 'ch4',
+      number: 'Night · what waits ahead',
+      title: 'Reflections of Unknown',
+      description: 'The horizon never actually arrives — it simply keeps its distance, patient and unbothered, asking only that you keep walking toward it. Somewhere past the last visible star is a place with no name yet. That\'s usually where the best journeys are headed.',
+      gradient: 'linear-gradient(180deg, #3B3775 0%, #1B2A52 55%, #0B1435 100%)',
+      textColor: '#EDEFFA',
+      align: 'right' as const,
+    },
+  ];
+
   return (
-    <Column maxWidth="m" gap="xl" paddingY="12" horizontal="center">
-      <Schema
-        as="webPage"
-        baseURL={baseURL}
-        path={home.path}
-        title={home.title}
-        description={home.description}
-        image={`/api/og/generate?title=${encodeURIComponent(home.title)}`}
-        author={{
-          name: person.name,
-          url: `${baseURL}${about.path}`,
-          image: `${baseURL}${person.avatar}`,
-        }}
-      />
-      <Column fillWidth horizontal="center" gap="m">
-        <Column maxWidth="s" horizontal="center" align="center">
-          {home.featured.display && (
-            <RevealFx
-              fillWidth
-              horizontal="center"
-              paddingTop="16"
-              paddingBottom="32"
-              paddingLeft="12"
-            >
-              <Badge
-                background="brand-alpha-weak"
-                paddingX="12"
-                paddingY="4"
-                onBackground="neutral-strong"
-                textVariant="label-default-s"
-                arrow={false}
-                href={home.featured.href}
-              >
-                <Row paddingY="2">{home.featured.title}</Row>
-              </Badge>
-            </RevealFx>
-          )}
-          <RevealFx translateY="4" fillWidth horizontal="center" paddingBottom="16">
-            <Heading wrap="balance" variant="display-strong-l">
-              {home.headline}
-            </Heading>
-          </RevealFx>
-          <RevealFx translateY="8" delay={0.2} fillWidth horizontal="center" paddingBottom="32">
-            <Text wrap="balance" onBackground="neutral-weak" variant="heading-default-xl">
-              {home.subline}
-            </Text>
-          </RevealFx>
-          <RevealFx paddingTop="12" delay={0.4} horizontal="center" paddingLeft="12">
-            <Button
-              id="about"
-              data-border="rounded"
-              href={about.path}
-              variant="secondary"
-              size="m"
-              weight="default"
-              arrowIcon
-            >
-              <Row gap="8" vertical="center" paddingRight="4">
-                {about.avatar.display && (
-                  <Avatar
-                    marginRight="8"
-                    style={{ marginLeft: "-0.75rem" }}
-                    src={person.avatar}
-                    size="m"
-                  />
-                )}
-                {about.title}
-              </Row>
-            </Button>
-          </RevealFx>
-        </Column>
-      </Column>
+    <>
+      <BirdAnimation count={8} />
 
-      {/* Travel Stats Bar */}
-      <RevealFx translateY="8" delay={0.5} fillWidth>
-        <Row
-          fillWidth
-          gap="4"
-          wrap
-          horizontal="center"
-          paddingX="12"
-          paddingY="4"
-        >
-          {travelStats.map((stat, index) => (
-            <Column
-              key={index}
-              horizontal="center"
-              align="center"
-              padding="20"
-              gap="4"
-              background="brand-alpha-weak"
-              border="brand-alpha-medium"
-              radius="l"
-              style={{ flex: "1", minWidth: "140px" }}
-            >
-              <Heading variant="display-strong-s" onBackground="brand-strong">
-                {stat.value}
-              </Heading>
-              <Text variant="label-default-s" onBackground="neutral-weak">
-                {stat.label}
-              </Text>
-            </Column>
-          ))}
-        </Row>
-      </RevealFx>
+      {/* Hero Section */}
+      <section className="relative w-full min-h-screen flex flex-col items-center justify-center overflow-hidden px-[6vw] py-12"
+        style={{
+          background: 'radial-gradient(ellipse at 50% 115%, #F0A868 0%, rgba(240,168,104,0) 45%), linear-gradient(180deg, #1B4B7A 0%, #5FA3D0 55%, #D9EDF7 100%)',
+        }}>
+        <div className="relative z-30 text-center max-w-3xl">
+          <span className="block italic text-sm uppercase tracking-widest text-white/90 mb-6">
+            a wandering
+          </span>
+          <h1 className="text-6xl md:text-8xl font-semibold italic leading-tight text-white mb-8" style={{ textShadow: '0 4px 40px rgba(22,35,58,0.25)' }}>
+            Journey Beyond<br />Horizon
+          </h1>
+          <p className="text-lg max-w-2xl mx-auto text-slate-700 leading-relaxed mb-8">
+            Where the sky keeps no borders, and every bird flying toward it knows the way home before it knows where home is.
+          </p>
+          <nav className="flex flex-wrap justify-center gap-6 mb-12">
+            <a href="#ch1" className="text-xs uppercase tracking-widest text-slate-800 hover:text-orange-600 transition border-r border-slate-400 pr-6">
+              Journey Within
+            </a>
+            <a href="#ch2" className="text-xs uppercase tracking-widest text-slate-800 hover:text-orange-600 transition border-r border-slate-400 pr-6">
+              From the Memory Lane
+            </a>
+            <a href="#ch3" className="text-xs uppercase tracking-widest text-slate-800 hover:text-orange-600 transition border-r border-slate-400 pr-6">
+              Beyond Visuals
+            </a>
+            <a href="#ch4" className="text-xs uppercase tracking-widest text-slate-800 hover:text-orange-600 transition">
+              Reflections of Unknown
+            </a>
+          </nav>
+        </div>
 
-      <RevealFx translateY="16" delay={0.6}>
-        <Projects range={[1, 1]} />
-      </RevealFx>
-      {routes["/blog"] && (
-        <Column fillWidth gap="24" marginBottom="l">
-          <Row fillWidth paddingRight="64">
-            <Line maxWidth={48} />
-          </Row>
-          <Row fillWidth gap="24" marginTop="40" s={{ direction: "column" }}>
-            <Row flex={1} paddingLeft="l" paddingTop="24">
-              <Heading as="h2" variant="display-strong-xs" wrap="balance">
-                Latest from the Yatra Journal
-              </Heading>
-            </Row>
-            <Row flex={3} paddingX="20">
-              <Posts range={[1, 2]} columns="2" />
-            </Row>
-          </Row>
-          <Row fillWidth paddingLeft="64" horizontal="end">
-            <Line maxWidth={48} />
-          </Row>
-        </Column>
-      )}
-      <Projects range={[2]} />
-      <Mailchimp />
-    </Column>
+        <ScrollCue />
+      </section>
+
+      {/* Journey Chapters */}
+      {chapterGradients.map((chapter) => (
+        <JourneySection
+          key={chapter.id}
+          id={chapter.id}
+          number={chapter.number}
+          title={chapter.title}
+          subtitle=""
+          description={chapter.description}
+          gradient={chapter.gradient}
+          textColor={chapter.textColor}
+          align={chapter.align}
+        />
+      ))}
+
+      {/* Footer */}
+      <footer className="relative w-full bg-blue-950 text-white/60 text-center py-12 text-sm uppercase tracking-widest">
+        <p><em>Journey Beyond Horizon</em> — some distances are only ever crossed in the imagining.</p>
+      </footer>
+    </>
   );
 }
