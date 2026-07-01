@@ -58,7 +58,7 @@ const home: Home = {
   featured: {
     display: true,
     title: (
-      <Row gap="12" vertical="center">
+      <Row gap={12} vertical="center">
         <strong className="ml-4">Featured Journey</strong>{" "}
         <Line background="brand-alpha-strong" vert height="20" />
         <Text marginRight="4" onBackground="accent-medium">

@@ -66,7 +66,7 @@ export function ImageUploader({
   };
 
   return (
-    <Column fillWidth gap="12">
+    <Column fillWidth gap={12}>
       <input
         ref={fileInputRef}
         type="file"
@@ -75,7 +75,7 @@ export function ImageUploader({
         style={{ display: 'none' }}
       />
 
-      <Row gap="12">
+      <Row gap={12}>
         <Button
           variant="secondary"
           size="m"
@@ -108,7 +108,7 @@ export function ImageUploader({
       {preview && (
         <Column
           fillWidth
-          gap="8"
+          gap={8}
           padding="12"
           style={{
             backgroundColor: 'var(--neutral-alpha-weak)',

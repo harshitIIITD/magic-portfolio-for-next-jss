@@ -27,7 +27,7 @@ export function DataTable<T extends { id: string }>({
 }: DataTableProps<T>) {
   if (data.length === 0) {
     return (
-      <Column padding="32" horizontal="center" vertical="center" gap="16">
+      <Column padding="32" horizontal="center" vertical="center" gap={16}>
         <Text variant="body-default-m" onBackground="neutral-weak">
           {emptyMessage}
         </Text>
@@ -36,12 +36,12 @@ export function DataTable<T extends { id: string }>({
   }
 
   return (
-    <Column fillWidth gap="0">
+    <Column fillWidth gap={0}>
       {/* Table Header */}
       <Row
         fillWidth
         padding="16"
-        gap="16"
+        gap={16}
         style={{
           borderBottom: '1px solid var(--neutral-alpha-weak)',
           backgroundColor: 'var(--neutral-alpha-weak)',
@@ -72,7 +72,7 @@ export function DataTable<T extends { id: string }>({
           key={row.id}
           fillWidth
           padding="16"
-          gap="16"
+          gap={16}
           style={{
             borderBottom: '1px solid var(--neutral-alpha-weak)',
           }}
@@ -101,7 +101,7 @@ export function DataTable<T extends { id: string }>({
             </Column>
           ))}
           {(onEdit || onDelete) && (
-            <Row gap="8" style={{ width: '120px' }}>
+            <Row gap={8} style={{ width: '120px' }}>
               {onEdit && (
                 <Button
                   variant="tertiary"

@@ -41,11 +41,11 @@ export function LoginForm() {
 
   return (
     <form onSubmit={handleSubmit}>
-      <Column gap="32" maxWidth="s" fillWidth>
+      <Column gap={32} maxWidth="s" fillWidth>
         {/* Branding */}
-        <Column gap="12" horizontal="center" align="center">
+        <Column gap={12} horizontal="center" align="center">
           <Row
-            gap="12"
+            gap={12}
             vertical="center"
             padding="16"
             background="brand-alpha-weak"
@@ -53,12 +53,12 @@ export function LoginForm() {
             radius="l"
           >
             <Icon name="mapPin" size="l" onBackground="brand-strong" />
-            <Column gap="2">
+            <Column gap={2}>
               <Text variant="heading-strong-l" onBackground="brand-strong">BK Manthan</Text>
               <Text variant="label-default-s" onBackground="neutral-weak">Travel CMS</Text>
             </Column>
           </Row>
-          <Column gap="4" align="center">
+          <Column gap={4} align="center">
             <Heading variant="heading-strong-xl">Welcome Back</Heading>
             <Text variant="body-default-m" onBackground="neutral-weak" align="center">
               Sign in to manage your travel portfolio
@@ -80,7 +80,7 @@ export function LoginForm() {
           </Text>
         )}
 
-        <Column gap="16">
+        <Column gap={16}>
           <Input
             id="email"
             label="Email"

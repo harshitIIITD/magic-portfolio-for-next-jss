@@ -128,7 +128,7 @@ export const Mailchimp: React.FC<React.ComponentProps<typeof Column>> = ({ ...fl
           fillWidth
           maxWidth={24}
           s={{ direction: "column" }}
-          gap="8"
+          gap={8}
         >
           <Input
             formNoValidate

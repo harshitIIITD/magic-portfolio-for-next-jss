@@ -34,7 +34,7 @@ export function AdminNav() {
     <Column
       fillHeight
       padding="20"
-      gap="24"
+      gap={24}
       background="brand-alpha-weak"
       style={{
         borderRight: '1px solid var(--brand-alpha-medium)',
@@ -45,10 +45,10 @@ export function AdminNav() {
       }}
     >
       {/* Branded Header */}
-      <Column gap="4" paddingBottom="8">
-        <Row gap="10" vertical="center">
+      <Column gap={4} paddingBottom="8">
+        <Row gap={10} vertical="center">
           <Icon name="mapPin" size="m" onBackground="brand-strong" />
-          <Column gap="0">
+          <Column gap={0}>
             <Text variant="heading-strong-l" onBackground="brand-strong">BK Manthan</Text>
             <Text variant="label-default-s" onBackground="neutral-weak">Travel CMS</Text>
           </Column>
@@ -58,7 +58,7 @@ export function AdminNav() {
       <Line background="brand-alpha-medium" />
 
       {/* Navigation Links */}
-      <Column gap="4" fillWidth flex={1}>
+      <Column gap={4} fillWidth flex={1}>
         {navItems.map((item) => {
           const isActive = pathname === item.href ||
             (item.href !== '/admin' && pathname?.startsWith(item.href));
@@ -76,7 +76,7 @@ export function AdminNav() {
                 background: isActive ? 'var(--brand-alpha-medium)' : undefined,
               }}
             >
-              <Row gap="12" vertical="center">
+              <Row gap={12} vertical="center">
                 <Icon name={item.icon as any} size="s" />
                 <Text variant="body-default-m">{item.label}</Text>
               </Row>
@@ -99,7 +99,7 @@ export function AdminNav() {
           paddingLeft: '12px',
         }}
       >
-        <Row gap="12" vertical="center">
+        <Row gap={12} vertical="center">
           <Icon name="logout" size="s" />
           <Text variant="body-default-m">
             {isLoggingOut ? 'Signing out...' : 'Sign Out'}

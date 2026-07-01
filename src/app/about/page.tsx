@@ -73,7 +73,7 @@ export default function About() {
           style={{ top: "50%", transform: "translateY(-50%)" }}
           position="fixed"
           paddingLeft="24"
-          gap="32"
+          gap={32}
           s={{ hide: true }}
         >
           <TableOfContents structure={structure} about={about} />
@@ -96,12 +96,12 @@ export default function About() {
             horizontal="center"
           >
             <Avatar src={person.avatar} size="xl" />
-            <Row gap="8" vertical="center">
+            <Row gap={8} vertical="center">
               <Icon onBackground="accent-weak" name="globe" />
               {person.location}
             </Row>
             {person.languages && person.languages.length > 0 && (
-              <Row wrap gap="8">
+              <Row wrap gap={8}>
                 {person.languages.map((language, index) => (
                   <Tag key={index} size="l">
                     {language}
@@ -126,7 +126,7 @@ export default function About() {
                 background="brand-alpha-weak"
                 radius="full"
                 padding="4"
-                gap="8"
+                gap={8}
                 marginBottom="m"
                 vertical="center"
                 className={styles.blockAlign}
@@ -135,7 +135,7 @@ export default function About() {
                 }}
               >
                 <Icon paddingLeft="12" name="calendar" onBackground="brand-weak" />
-                <Row paddingX="8">Schedule a call</Row>
+                <Row paddingX={8}>Schedule a call</Row>
                 <IconButton
                   href={about.calendar.link}
                   data-border="rounded"
@@ -159,7 +159,7 @@ export default function About() {
                 className={styles.blockAlign}
                 paddingTop="20"
                 paddingBottom="8"
-                gap="8"
+                gap={8}
                 wrap
                 horizontal="center"
                 fitWidth
@@ -202,20 +202,20 @@ export default function About() {
               className={styles.blockAlign}
               paddingTop="12"
               paddingBottom="4"
-              gap="8"
+              gap={8}
               wrap
               fitWidth
             >
-              <Badge background="brand-alpha-weak" paddingX="12" paddingY="6" onBackground="brand-strong" textVariant="label-default-s" arrow={false}>
+              <Badge background="brand-alpha-weak" paddingX={12} paddingY={6} onBackground="brand-strong" textVariant="label-default-s" arrow={false}>
                 28 States
               </Badge>
-              <Badge background="accent-alpha-weak" paddingX="12" paddingY="6" onBackground="accent-strong" textVariant="label-default-s" arrow={false}>
+              <Badge background="accent-alpha-weak" paddingX={12} paddingY={6} onBackground="accent-strong" textVariant="label-default-s" arrow={false}>
                 7 Years Traveling
               </Badge>
-              <Badge background="brand-alpha-weak" paddingX="12" paddingY="6" onBackground="brand-strong" textVariant="label-default-s" arrow={false}>
+              <Badge background="brand-alpha-weak" paddingX={12} paddingY={6} onBackground="brand-strong" textVariant="label-default-s" arrow={false}>
                 10,000+ Photos
               </Badge>
-              <Badge background="accent-alpha-weak" paddingX="12" paddingY="6" onBackground="accent-strong" textVariant="label-default-s" arrow={false}>
+              <Badge background="accent-alpha-weak" paddingX={12} paddingY={6} onBackground="accent-strong" textVariant="label-default-s" arrow={false}>
                 17,000+ km
               </Badge>
             </Row>
@@ -252,7 +252,7 @@ export default function About() {
                     <Text variant="body-default-s" onBackground="brand-weak" marginBottom="m">
                       {experience.role}
                     </Text>
-                    <Column as="ul" gap="16">
+                    <Column as="ul" gap={16}>
                       {experience.achievements.map(
                         (achievement: React.ReactNode, index: number) => (
                           <Text
@@ -266,7 +266,7 @@ export default function About() {
                       )}
                     </Column>
                     {experience.images && experience.images.length > 0 && (
-                      <Row fillWidth paddingTop="m" paddingLeft="40" gap="12" wrap>
+                      <Row fillWidth paddingTop="m" paddingLeft="40" gap={12} wrap>
                         {experience.images.map((image, index) => (
                           <Row
                             key={index}
@@ -299,7 +299,7 @@ export default function About() {
               </Heading>
               <Column fillWidth gap="l" marginBottom="40">
                 {about.studies.institutions.map((institution, index) => (
-                  <Column key={`${institution.name}-${index}`} fillWidth gap="4">
+                  <Column key={`${institution.name}-${index}`} fillWidth gap={4}>
                     <Text id={institution.name} variant="heading-strong-l">
                       {institution.name}
                     </Text>
@@ -324,7 +324,7 @@ export default function About() {
               </Heading>
               <Column fillWidth gap="l">
                 {about.technical.skills.map((skill, index) => (
-                  <Column key={`${skill}-${index}`} fillWidth gap="4">
+                  <Column key={`${skill}-${index}`} fillWidth gap={4}>
                     <Text id={skill.title} variant="heading-strong-l">
                       {skill.title}
                     </Text>
@@ -332,7 +332,7 @@ export default function About() {
                       {skill.description}
                     </Text>
                     {skill.tags && skill.tags.length > 0 && (
-                      <Row wrap gap="8" paddingTop="8">
+                      <Row wrap gap={8} paddingTop="8">
                         {skill.tags.map((tag, tagIndex) => (
                           <Tag key={`${skill.title}-${tagIndex}`} size="l" prefixIcon={tag.icon}>
                             {tag.name}
@@ -341,7 +341,7 @@ export default function About() {
                       </Row>
                     )}
                     {skill.images && skill.images.length > 0 && (
-                      <Row fillWidth paddingTop="m" gap="12" wrap>
+                      <Row fillWidth paddingTop="m" gap={12} wrap>
                         {skill.images.map((image, index) => (
                           <Row
                             key={index}

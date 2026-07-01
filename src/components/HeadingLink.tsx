@@ -51,7 +51,7 @@ export const HeadingLink: React.FC<HeadingLinkProps> = ({ id, level, children, s
       onClick={() => copyURL(id)}
       className={styles.control}
       vertical="center"
-      gap="4"
+      gap={4}
     >
       <Heading className={styles.text} id={id} variant={variant} as={asTag}>
         {children}

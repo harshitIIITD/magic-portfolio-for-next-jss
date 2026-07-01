@@ -99,7 +99,7 @@ export default function BlogListPage() {
       label: 'Title',
       width: '3',
       render: (value, row) => (
-        <Column gap="4">
+        <Column gap={4}>
           <Text variant="body-default-m" onBackground="neutral-strong">
             {value}
           </Text>
@@ -162,7 +162,7 @@ export default function BlogListPage() {
   }
 
   return (
-    <Column fillWidth gap="24">
+    <Column fillWidth gap={24}>
       {/* Header */}
       <Row fillWidth horizontal="between" vertical="center">
         <Heading variant="display-strong-s">Blog Posts</Heading>
@@ -177,7 +177,7 @@ export default function BlogListPage() {
       </Row>
 
       {/* Filters */}
-      <Row fillWidth gap="16" wrap>
+      <Row fillWidth gap={16} wrap>
         <Input
           id="search"
           label=""
@@ -186,7 +186,7 @@ export default function BlogListPage() {
           style={{ flex: '1', minWidth: '200px' }}
           placeholder="Search by title..."
         />
-        <Row gap="8">
+        <Row gap={8}>
           <Button
             variant={filter === 'all' ? 'secondary' : 'tertiary'}
             size="m"

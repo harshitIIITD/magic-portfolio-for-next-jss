@@ -78,7 +78,7 @@ const RouteGuard: React.FC<RouteGuardProps> = ({ children }) => {
 
   if (loading) {
     return (
-      <Flex fillWidth paddingY="128" horizontal="center">
+      <Flex fillWidth paddingY={128} horizontal="center">
         <Spinner />
       </Flex>
     );
@@ -90,11 +90,11 @@ const RouteGuard: React.FC<RouteGuardProps> = ({ children }) => {
 
   if (isPasswordRequired && !isAuthenticated) {
     return (
-      <Column paddingY="128" maxWidth={24} gap="24" center>
+      <Column paddingY={128} maxWidth={24} gap={24} center>
         <Heading align="center" wrap="balance">
           This page is password protected
         </Heading>
-        <Column fillWidth gap="8" horizontal="center">
+        <Column fillWidth gap={8} horizontal="center">
           <PasswordInput
             id="password"
             label="Password"

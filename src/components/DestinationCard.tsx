@@ -70,13 +70,13 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
         gap="l"
       >
         {/* Destination header with location pin */}
-        <Flex fillWidth vertical="center" gap="12" wrap>
+        <Flex fillWidth vertical="center" gap={12} wrap>
           <StampEffect icon="mapPin" duration={0.4}>
             <Icon name="location" size="m" />
           </StampEffect>
-          <Flex flex={5} direction="column" gap="8">
+          <Flex flex={5} direction="column" gap={8}>
             {destination && (
-              <Flex gap="8" vertical="center">
+              <Flex gap={8} vertical="center">
                 <Badge>
                   {destination}
                 </Badge>
@@ -102,9 +102,9 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
 
         {/* Journey metadata */}
         {(travelDate || duration) && (
-          <Row gap="16" wrap>
+          <Row gap={16} wrap>
             {travelDate && (
-              <Flex gap="8" vertical="center">
+              <Flex gap={8} vertical="center">
                 <Icon name="calendar" size="s" />
                 <Text size="s" variant="body-default-s" onBackground="neutral-weak">
                   {travelDate}
@@ -112,7 +112,7 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
               </Flex>
             )}
             {duration && (
-              <Flex gap="8" vertical="center">
+              <Flex gap={8} vertical="center">
                 <Icon name="path" size="s" />
                 <Text size="s" variant="body-default-s" onBackground="neutral-weak">
                   {duration}
@@ -124,7 +124,7 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
 
         {/* Main content */}
         {(avatars?.length > 0 || description?.trim() || content?.trim() || tags) && (
-          <Column flex={7} gap="16">
+          <Column flex={7} gap={16}>
             {avatars?.length > 0 && <AvatarGroup avatars={avatars} size="m" reverse />}
             {description?.trim() && (
               <Text wrap="balance" variant="body-default-s" onBackground="neutral-weak">
@@ -134,7 +134,7 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
 
             {/* Travel tags */}
             {tags && tags.length > 0 && (
-              <Flex gap="8" wrap>
+              <Flex gap={8} wrap>
                 {tags.map((tag, index) => (
                   <Badge key={index}>
                     {tag}
@@ -144,7 +144,7 @@ export const DestinationCard: React.FC<DestinationCardProps> = ({
             )}
 
             {/* Action links */}
-            <Flex gap="24" wrap>
+            <Flex gap={24} wrap>
               {content?.trim() && (
                 <SmartLink
                   suffixIcon="arrowRight"

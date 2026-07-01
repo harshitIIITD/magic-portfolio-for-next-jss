@@ -44,17 +44,17 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ structure, about }) =
       }}
       position="fixed"
       paddingLeft="24"
-      gap="32"
+      gap={32}
       m={{ hide: true }}
     >
       {structure
         .filter((section) => section.display)
         .map((section, sectionIndex) => (
-          <Column key={sectionIndex} gap="12">
+          <Column key={sectionIndex} gap={12}>
             <Flex
               cursor="interactive"
               className={styles.hover}
-              gap="8"
+              gap={8}
               vertical="center"
               onClick={() => scrollTo(section.title, 80)}
             >
@@ -69,7 +69,7 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ structure, about }) =
                     key={itemIndex}
                     style={{ cursor: "pointer" }}
                     className={styles.hover}
-                    gap="12"
+                    gap={12}
                     paddingLeft="24"
                     vertical="center"
                     onClick={() => scrollTo(item, 80)}

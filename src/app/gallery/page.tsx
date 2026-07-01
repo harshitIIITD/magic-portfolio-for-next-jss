@@ -28,7 +28,7 @@ export default function Gallery() {
           image: `${baseURL}${person.avatar}`,
         }}
       />
-      <Column fillWidth gap="16" paddingBottom="8">
+      <Column fillWidth gap={16} paddingBottom="8">
         <Heading variant="display-strong-l" wrap="balance">
           {gallery.title}
         </Heading>

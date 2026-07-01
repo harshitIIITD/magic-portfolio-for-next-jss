@@ -136,13 +136,13 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
 
   return (
     <form onSubmit={handleSubmit}>
-      <Column fillWidth gap="24">
+      <Column fillWidth gap={24}>
         {/* Header */}
         <Row fillWidth horizontal="between" vertical="center">
           <Heading variant="display-strong-s">
             {mode === 'create' ? 'Create Blog Post' : 'Edit Blog Post'}
           </Heading>
-          <Row gap="12">
+          <Row gap={12}>
             <Button
               variant="tertiary"
               size="m"
@@ -181,7 +181,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
         {/* Form Fields */}
         <Column
           fillWidth
-          gap="24"
+          gap={24}
           padding="24"
           style={{
             backgroundColor: 'var(--neutral-alpha-weak)',
@@ -189,7 +189,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           }}
         >
           {/* Title */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Text variant="label-default-s" onBackground="neutral-strong">
               Title *
             </Text>
@@ -206,13 +206,13 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Slug */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Row fillWidth horizontal="between" vertical="center">
               <Text variant="label-default-s" onBackground="neutral-strong">
                 Slug *
               </Text>
               {mode === 'create' && (
-                <Row gap="8" vertical="center">
+                <Row gap={8} vertical="center">
                   <input
                     type="checkbox"
                     checked={autoSlug}
@@ -243,7 +243,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Summary */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Text variant="label-default-s" onBackground="neutral-strong">
               Summary
             </Text>
@@ -273,7 +273,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Content */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Text variant="label-default-s" onBackground="neutral-strong">
               Content * (Markdown supported)
             </Text>
@@ -300,8 +300,8 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Location & Coordinates Row */}
-          <Row fillWidth gap="16" wrap>
-            <Column style={{ flex: 1, minWidth: '200px' }} gap="8">
+          <Row fillWidth gap={16} wrap>
+            <Column style={{ flex: 1, minWidth: '200px' }} gap={8}>
               <Text variant="label-default-s" onBackground="neutral-strong">
                 Location
               </Text>
@@ -315,7 +315,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
                 placeholder="Mumbai, India"
               />
             </Column>
-            <Column style={{ flex: 1, minWidth: '200px' }} gap="8">
+            <Column style={{ flex: 1, minWidth: '200px' }} gap={8}>
               <Text variant="label-default-s" onBackground="neutral-strong">
                 Coordinates
               </Text>
@@ -332,7 +332,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Row>
 
           {/* Featured Image */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Text variant="label-default-s" onBackground="neutral-strong">
               Featured Image
             </Text>
@@ -345,7 +345,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Tags */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Text variant="label-default-s" onBackground="neutral-strong">
               Tags
             </Text>
@@ -359,7 +359,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Publish Date */}
-          <Column fillWidth gap="8">
+          <Column fillWidth gap={8}>
             <Text variant="label-default-s" onBackground="neutral-strong">
               Publish Date
             </Text>
@@ -375,8 +375,8 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
           </Column>
 
           {/* Toggles */}
-          <Row fillWidth gap="24" wrap>
-            <Row gap="12" vertical="center">
+          <Row fillWidth gap={24} wrap>
+            <Row gap={12} vertical="center">
               <input
                 type="checkbox"
                 checked={formData.published}
@@ -385,7 +385,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
                 }
                 style={{ cursor: 'pointer' }}
               />
-              <Column gap="4">
+              <Column gap={4}>
                 <Text variant="label-default-s" onBackground="neutral-strong">
                   Published
                 </Text>
@@ -394,7 +394,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
                 </Text>
               </Column>
             </Row>
-            <Row gap="12" vertical="center">
+            <Row gap={12} vertical="center">
               <input
                 type="checkbox"
                 checked={formData.featured}
@@ -403,7 +403,7 @@ export function BlogPostForm({ postId, initialData, mode }: BlogPostFormProps) {
                 }
                 style={{ cursor: 'pointer' }}
               />
-              <Column gap="4">
+              <Column gap={4}>
                 <Text variant="label-default-s" onBackground="neutral-strong">
                   Featured
                 </Text>

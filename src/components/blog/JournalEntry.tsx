@@ -63,15 +63,15 @@ export default function JournalEntry({ post, thumbnail, direction, location }: J
       )}
 
       <Row fillWidth>
-        <Column maxWidth={28} paddingY="24" paddingX="l" gap="20" vertical="center">
+        <Column maxWidth={28} paddingY={24} paddingX="l" gap={20} vertical="center">
           {/* Entry header with date and location */}
-          <Flex fillWidth gap="12" wrap vertical="center" horizontal="between">
-            <Row gap="24" vertical="center">
-              <Row vertical="center" gap="16">
+          <Flex fillWidth gap={12} wrap vertical="center" horizontal="between">
+            <Row gap={24} vertical="center">
+              <Row vertical="center" gap={16}>
                 <Avatar src={person.avatar} size="s" />
                 <Text variant="label-default-s">{person.name}</Text>
               </Row>
-              <Flex gap="8" vertical="center" className={styles.dateStamp}>
+              <Flex gap={8} vertical="center" className={styles.dateStamp}>
                 <Icon name="calendar" size="s" />
                 <Text variant="body-default-xs" onBackground="neutral-weak">
                   {formatDate(post.metadata.publishedAt, false)}
@@ -81,7 +81,7 @@ export default function JournalEntry({ post, thumbnail, direction, location }: J
 
             {entryLocation && (
               <Badge className={styles.locationBadge}>
-                <Flex gap="4" vertical="center">
+                <Flex gap={4} vertical="center">
                   <Icon name="location" size="xs" />
                   <Text size="xs">{entryLocation}</Text>
                 </Flex>
@@ -96,7 +96,7 @@ export default function JournalEntry({ post, thumbnail, direction, location }: J
 
           {/* Tags */}
           {post.metadata.tag && (
-            <Flex gap="8" wrap>
+            <Flex gap={8} wrap>
               {(Array.isArray(post.metadata.tag) ? post.metadata.tag : [post.metadata.tag]).map(
                 (tag: string, index: number) => (
                   <Badge key={index}>

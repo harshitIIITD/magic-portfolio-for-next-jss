@@ -62,7 +62,7 @@ export const JourneyProgress: React.FC<JourneyProgressProps> = ({
         />
       </div>
       {showCoordinates && (
-        <Flex gap="8" horizontal="center" className={styles.coordinates}>
+        <Flex gap={8} horizontal="center" className={styles.coordinates}>
           <Text size="xs" variant="body-default-s">
             {coordinates.lat.toFixed(4)}° N
           </Text>

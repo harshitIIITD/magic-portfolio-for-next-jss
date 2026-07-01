@@ -29,7 +29,7 @@ export default function Blog() {
           image: `${baseURL}${person.avatar}`,
         }}
       />
-      <Column fillWidth gap="8" paddingBottom="32" paddingLeft="24" paddingRight="24">
+      <Column fillWidth gap={8} paddingBottom="32" paddingLeft="24" paddingRight="24">
         <Heading variant="display-strong-l" wrap="balance">
           {blog.title}
         </Heading>
@@ -38,7 +38,7 @@ export default function Blog() {
         </Text>
         <Line background="brand-alpha-medium" marginTop="16" />
       </Column>
-      <Column fillWidth flex={1} gap="40">
+      <Column fillWidth flex={1} gap={40}>
         <Posts range={[1, 1]} thumbnail />
         <Posts range={[2, 3]} columns="2" thumbnail direction="column" />
         <Mailchimp marginBottom="l" />

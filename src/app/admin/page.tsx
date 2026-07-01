@@ -86,10 +86,10 @@ export default async function AdminDashboard() {
   };
 
   return (
-    <Column gap="32" fillWidth>
+    <Column gap={32} fillWidth>
       {/* Header */}
-      <Column gap="4">
-        <Row gap="12" vertical="center">
+      <Column gap={4}>
+        <Row gap={12} vertical="center">
           <Icon name="mapPin" size="m" onBackground="brand-strong" />
           <Heading variant="display-strong-l">Dashboard</Heading>
         </Row>
@@ -101,20 +101,20 @@ export default async function AdminDashboard() {
       <Line background="neutral-alpha-weak" />
 
       {/* Stats Grid */}
-      <Row gap="16" wrap>
+      <Row gap={16} wrap>
         {statCards.map((card) => {
           const data = statValues[card.key as keyof typeof statValues];
           return (
             <Column
               key={card.key}
               padding="24"
-              gap="12"
+              gap={12}
               background={`${card.color}-alpha-weak` as any}
               border={`${card.color}-alpha-medium` as any}
               radius="l"
               style={{ flex: '1', minWidth: '220px' }}
             >
-              <Row gap="8" vertical="center" horizontal="between">
+              <Row gap={8} vertical="center" horizontal="between">
                 <Text variant="label-default-s" onBackground="neutral-weak">
                   {card.label}
                 </Text>
@@ -132,9 +132,9 @@ export default async function AdminDashboard() {
       </Row>
 
       {/* Quick Actions */}
-      <Column gap="16">
+      <Column gap={16}>
         <Heading variant="heading-strong-l">Quick Actions</Heading>
-        <Row gap="12" wrap>
+        <Row gap={12} wrap>
           <Button
             href="/admin/blog/new"
             variant="secondary"
